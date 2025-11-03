@@ -1,0 +1,38 @@
+private Connection connection;
+ 	private Scanner scanner;
+
+ 	public patient (Connection connection,Scanner scanner){
+ 	this.connection = connection;
+ 	this.scanner = scanner;
+ }
+
+ public void addPatient(){
+ 	System.out.println("enter patient name");
+ 	String name = scanner.next();
+ 	System.out.println("enter patient age ");
+ 	int age = scanner.nextInt();
+ 	System.out.println("enter patient gender");
+ 	String name = scanner.next();
+ 	 try{
+ 	 	String query = "INSERT INTO Patients(name,age,gender) VALUES (?,?,?)";
+ 	 	PreparedStatement preparedStatement = connection.preparedStatement(query);
+ 	 	preparedStatement.setString(parameterindex : 1 , name);
+        preparedStatement.setInt(parameterindex : 2 , age);
+        preparedStatement.setString(parameterindex : 3 , gender);
+        int affectedRows = preparedStudent.executeUpdate();
+        if (affectedRows>0) {
+        	System.out.println("add succesfully");
+        	
+        }
+        else{
+        	System.out.println("not succesfully");
+        }
+
+ 	 }
+ 	 catch(SQLException e){
+ 	 	e.printStackTrace();
+
+ 	 }
+    
+}
+ }

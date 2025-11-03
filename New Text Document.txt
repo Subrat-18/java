@@ -1,0 +1,43 @@
+class  Employee{
+
+void getDetails (X x, Y y,Z z)
+{
+System.out.println("geDetails() method");
+System.out.println(x);
+System.out.println(y);
+System.out.println(z);
+}
+void setDetails (java j,python p ,C c)
+{
+System.out.println("setDetails()method");
+System.out.println(j);
+System.out.println(p);
+System.out.println(c);
+}
+void acessDetails (Book book,Pen pen,Pencil pencil)
+{
+System.out.println("acessDetails() method");
+System.out.println(book);
+System.out.println(pen);
+System.out.println(pencil);
+}
+public static void main(String[] args)
+{
+Employee e = new Employee();
+ X x =new X();
+ Y y = new y();
+ Z z = new z();
+e.getDetails(x,y,z);
+System.out.println(**********);
+java j = new java();
+python p = new python();
+C c = new Cj,p,c();
+e.setDetails();
+System.out.println(**********8);
+book b = new book();
+pen wr = new pen();
+pencil dr = new pencil();
+e.acessDetails(b,wr,dr);
+
+}
+}
