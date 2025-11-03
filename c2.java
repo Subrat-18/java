@@ -22,8 +22,8 @@ s.student 1();
 s.student 2(); */
 
 new St().student();
-//new St().student 1();
-//new St().student 2();
+new St().student 1();
+new St().student 2();
 
 
 }
